@@ -1,3 +1,8 @@
+# Introduction
+
+# Background
+## What is REST
+
 # Creating the Visual Studio Solution
 
 For this how-to, we are going to create a solution that targets the 4.6 Framework.  We will be creating another version of this tutorial for .NET Core 2.0 after this article is complete.
