@@ -12,9 +12,9 @@ It is really easy to break an exposed interface due to SOAP relies on strong typ
 All of the strong typing is just not needed in distributed systems.  
 
 Soap offers the following benefits:
-WS-Security
-WS-AtomicTransaction
-WS-ReliableMessaging
+* WS-Security
+* WS-AtomicTransaction
+* WS-ReliableMessaging
 
 ## What is REST
 
