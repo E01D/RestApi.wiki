@@ -5,6 +5,14 @@
 
 # Creating the Visual Studio Solution
 
+Create a Visual Studio Project
+
+![Create a new ASP.NET project](https://github.com/E01D/RestApi/blob/master/wiki/images/AspNetcoreWebApplication.png)
+
+Choose the version of the framework you want.
+
+![Choose the framework version](https://github.com/E01D/RestApi/blob/master/wiki/images/AspNetcoreWebApplication-2.png)
+
 For this how-to, we are going to create a solution that targets the 4.6 Framework.  We will be creating another version of this tutorial for .NET Core 2.0 after this article is complete.
 
 Creating a basic Api
