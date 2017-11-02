@@ -1,7 +1,26 @@
 # Introduction
 
 # Background
+
+## Before REST there was SOAP
+
+Problems with Soap:
+Brittle
+
+It is really easy to break an exposed interface due to SOAP relies on strong typing.  Just changing a parameter from a integer 64 to an integer 32 will cause a client to no longer be able to communicate to the server.  Another way of thinking of it, imagine if you asked  a waitress for a 64 ounce coke, and all she could bring you was a 32 ounce.  Would you turn the coke down?  Most likely you would not and just adapt and order a refill.  If you were constrained by the same rules that SOAP is constrained by, most likely you would be thirsty till you could track down a larger glass.  
+
+All of the strong typing is just not needed in distributed systems.  
+
+Soap offers the following benefits:
+WS-Security
+WS-AtomicTransaction
+WS-ReliableMessaging
+
 ## What is REST
+
+REST stands for **Re**presentational **S**tate **T**ransfer.
+
+
 
 # Creating the Visual Studio Solution
 
