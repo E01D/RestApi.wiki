@@ -101,11 +101,19 @@ Is this many web pages really needed as a lot of the code appears to be the same
 # Utilizing a Command Pattern
 
 # Settings
+```chsarp
+XSettings.Connect(connectionString);
+XSettings.Set("Key", "Value");
 XSettings.Get("Key", "Value");
+
+```
 
 # Identifiers
 Almost all objects that exist in a database have identifers assigned to them, but the identifiers are usually only unique per table when they are numeric.  
 
+```chsarp
+XIdentification.Initialize(); // should connect using XSettings and get last identifier issued.
+```
 # Connecting the Api to the Database
 
 ## Setting up Migrations
